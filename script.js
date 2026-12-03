@@ -42,11 +42,15 @@ const screen = document.querySelector('.screen');
 let firstNum = '';
 let secondNum = '';
 let operator = '';
-
+let shouldResetScreen = false;
 
 numberButtons.forEach((button) => {
     button.addEventListener("click", () => {
-        if (operator == '') {
+        if (operator === '') {
+            if (shouldResetScreen === true) {
+                firstNum = '';
+                shouldResetScreen = false;
+            }
             firstNum += button.dataset.number;
             screen.textContent = firstNum;
         } else {
@@ -76,6 +80,7 @@ equalButton.addEventListener("click", () => {
     firstNum = String(result);
     operator = '';
     secondNum = '';
+    shouldResetScreen = true;
 })
 
 clearButton.addEventListener("click", () => {
@@ -83,4 +88,5 @@ clearButton.addEventListener("click", () => {
     firstNum = '';
     secondNum = '';
     operator = '';
+    shouldResetScreen = false;
 })
