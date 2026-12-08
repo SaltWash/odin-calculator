@@ -4,25 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Caluclator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="main-container">
         <div class="container">
-            <div class="screen">this is screen</div>
+            <div class="screen"></div>
             <div class="button-container">
                 <div class="row">
                     <button class="clear">AC</button>
                     <button class="operator" data-op="/">/</button>
                     <button class="operator" data-op="*">X</button>
                     <button class="operator" data-op="+">+</button>
+                    <button class="operator" data-op="-">-</button>
+                    <button class="delete">DEL</button>
                 </div>
                 <div class="row">
                     <button class="number" data-number="7">7</button>
                     <button class="number" data-number="8">8</button>
                     <button class="number" data-number="9">9</button>
-                    <button class="operator" data-op="-">-</button>
                 </div>
                 <div class="row">
                     <button class="number" data-number="4">4</button>
@@ -37,7 +39,6 @@
                 <div class="row">
                     <button class="number" data-number="0">0</button>
                     <button class="decimal">.</button>
-                    <button class="delete">DEL</button>
                     <button class="equal">=</button>
                 </div>
             </div>
